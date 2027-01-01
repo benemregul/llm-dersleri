@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-labelledby="t d">
+  <title id="t">LoRA fikri</title>
+  <desc id="d">Tam ince ayar ile küçük adaptör karşılaştırması</desc>
+  <rect width="860" height="240" fill="#f7f4ee"/>
+  <text x="24" y="32" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">İnce ayar: tüm kitabı mı, kenar notunu mu değiştirirsin?</text>
+  <rect x="24" y="55" width="390" height="160" rx="14" fill="#fff"/>
+  <text x="44" y="85" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Tam ince ayar</text>
+  <text x="44" y="112" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Modelin bütün ağırlıkları güncellenir.</text>
+  <text x="44" y="136" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Daha çok bellek ve GPU ister.</text>
+  <text x="44" y="160" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Eski beceriler unutulabilir.</text>
+  <text x="44" y="184" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">En esnek ama en pahalı yol.</text>
+  <rect x="446" y="55" width="390" height="160" rx="14" fill="#fff"/>
+  <text x="466" y="85" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">LoRA / QLoRA</text>
+  <text x="466" y="112" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Ana ağırlıklar dondurulur.</text>
+  <text x="466" y="136" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Küçük adaptör katmanları eğitilir.</text>
+  <text x="466" y="160" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">QLoRA, ana modeli 4 bitte tutar.</text>
+  <text x="466" y="184" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Colab gibi sınırlı ortamda işe yarar.</text>
+</svg>

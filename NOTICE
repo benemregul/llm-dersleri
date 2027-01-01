@@ -1,0 +1,38 @@
+LLM Dersleri
+============
+
+Bu depo, Maxime Labonne tarafından hazırlanan açık kaynak
+"LLM Course" çalışmasının Türkçe, öğrenme odaklı bir uyarlamasıdır.
+
+Kaynak çalışma:
+  LLM Course
+  Yazar: Maxime Labonne
+  Depo: https://github.com/mlabonne/llm-course
+  Lisans: Apache License 2.0
+
+Bu uyarlama:
+  - Kaynak dersin üç bölümünü (LLM Fundamentals, The LLM Scientist,
+    The LLM Engineer), defter listesini ve bağlantılı kaynakları kapsar.
+  - Metinleri sade Türkçe ile yeniden yazar; birebir çeviri değildir.
+  - Yol haritası görsellerini ve diyagramları Türkçe etiketlerle
+    yeniden tasarlar; kaynak görseller kopyalanmamıştır.
+  - Üçüncü taraf makale, video, makale (paper) ve araç metinlerini
+    kopyalamaz. Her dış kaynak için özgün, kısa bir Türkçe özet ekler.
+
+Değişiklik bildirimi (Apache-2.0 madde 4b):
+  Kaynak README metni, görseller ve yapı bu uyarlamada değiştirilmiştir.
+
+Telif:
+  Kaynak çalışma: Copyright Maxime Labonne
+  Bu uyarlamanın özgün Türkçe metni ve diyagramları eğitim amaçlıdır
+  ve aynı Apache-2.0 lisansı altında yayımlanır.
+
+Üçüncü taraf kaynaklar kendi lisanslarına tabidir. Bu depo yalnızca
+bağlantı verir ve kısa açıklama yazar.
+
+Kaynak dersteki teşekkürler (özet):
+  Yol haritası, Milan Milanović ve Romano Roth'un DevOps Roadmap
+  çalışmasından esinlenmiştir. Thomas Thelen, André Frade, Dino Dunn,
+  Magdalena Kuhn, Odoverdose ve eğitim kaynaklarına katkı veren herkese
+  teşekkür edilir. Kaynak yazar, listelenen kaynaklarla bağlantılı
+  olmadığını belirtir.

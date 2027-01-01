@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="t d">
+  <title id="t">RAG boru hattı</title>
+  <desc id="d">Belge yükle, parçala, göm, ara, cevapla</desc>
+  <rect width="900" height="260" fill="#f7f4ee"/>
+  <text x="24" y="32" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">RAG: modele açık kitap vermek</text>
+  <text x="24" y="56" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Önce belgeler hazırlanır. Soru gelince ilgili parçalar bulunur ve modele eklenir.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="24" y="80" width="150" height="70" rx="12" fill="#e8b86d"/>
+    <text x="99" y="110" text-anchor="middle" fill="#0f2744" font-size="13" font-weight="700">1. Belgeleri al</text>
+    <text x="99" y="130" text-anchor="middle" fill="#0f2744" font-size="11">PDF, site, not</text>
+    <rect x="194" y="80" width="150" height="70" rx="12" fill="#f0d7a8"/>
+    <text x="269" y="110" text-anchor="middle" fill="#0f2744" font-size="13" font-weight="700">2. Parçala</text>
+    <text x="269" y="130" text-anchor="middle" fill="#0f2744" font-size="11">Kısa, anlamlı dilimler</text>
+    <rect x="364" y="80" width="150" height="70" rx="12" fill="#7eb6d9"/>
+    <text x="439" y="110" text-anchor="middle" fill="#0f2744" font-size="13" font-weight="700">3. Gömme</text>
+    <text x="439" y="130" text-anchor="middle" fill="#0f2744" font-size="11">Anlam vektörü</text>
+    <rect x="534" y="80" width="150" height="70" rx="12" fill="#9ec9e6"/>
+    <text x="609" y="110" text-anchor="middle" fill="#0f2744" font-size="13" font-weight="700">4. Depola</text>
+    <text x="609" y="130" text-anchor="middle" fill="#0f2744" font-size="11">Vektör veritabanı</text>
+    <rect x="704" y="80" width="172" height="70" rx="12" fill="#8fcaa0"/>
+    <text x="790" y="110" text-anchor="middle" fill="#0f2744" font-size="13" font-weight="700">5. Soruya yakın parçayı bul</text>
+    <text x="790" y="130" text-anchor="middle" fill="#0f2744" font-size="11">ve modele ver</text>
+  </g>
+  <rect x="24" y="175" width="852" height="60" rx="12" fill="#fff"/>
+  <text x="44" y="200" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Analoji: Kapalı kitap sınavında öğrenci ezberden yazar. RAG, öğrencinin ilgili sayfayı açıp bakmasına benzer.</text>
+  <text x="44" y="222" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Modelin ağırlıkları değişmez. Değişen şey, soruya eklenen bağlamdır.</text>
+</svg>

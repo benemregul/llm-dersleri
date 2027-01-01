@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="t d">
+  <title id="t">Bir LLM cevabı nasıl üretir</title>
+  <desc id="d">Metin, jeton, dikkat katmanları, örnekleme</desc>
+  <rect width="900" height="180" fill="#f7f4ee"/>
+  <text x="24" y="32" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Bir LLM cevabı nasıl üretir?</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="24" y="55" width="150" height="90" rx="12" fill="#e8b86d"/>
+    <text x="99" y="95" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">1. Metin</text>
+    <text x="99" y="118" text-anchor="middle" fill="#0f2744" font-size="12">Kullanıcı yazar</text>
+    <polygon points="184,100 204,100 204,92 222,105 204,118 204,110 184,110" fill="#0f2744"/>
+    <rect x="232" y="55" width="150" height="90" rx="12" fill="#f0d7a8"/>
+    <text x="307" y="95" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">2. Jeton</text>
+    <text x="307" y="118" text-anchor="middle" fill="#0f2744" font-size="12">Parçalara ve sayıya</text>
+    <polygon points="392,100 412,100 412,92 430,105 412,118 412,110 392,110" fill="#0f2744"/>
+    <rect x="440" y="55" width="180" height="90" rx="12" fill="#7eb6d9"/>
+    <text x="530" y="95" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">3. Dikkat katmanları</text>
+    <text x="530" y="118" text-anchor="middle" fill="#0f2744" font-size="12">Bağlamı birbirine bağlar</text>
+    <polygon points="630,100 650,100 650,92 668,105 650,118 650,110 630,110" fill="#0f2744"/>
+    <rect x="678" y="55" width="198" height="90" rx="12" fill="#8fcaa0"/>
+    <text x="777" y="95" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">4. Sonraki jeton</text>
+    <text x="777" y="118" text-anchor="middle" fill="#0f2744" font-size="12">Seçilir ve metne döner</text>
+  </g>
+</svg>
