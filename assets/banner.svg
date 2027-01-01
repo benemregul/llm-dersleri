@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">LLM Dersleri</title>
+  <desc id="desc">Türkçe LLM kursunun sade kapak görseli</desc>
+  <rect width="960" height="220" rx="24" fill="#0f2744"/>
+  <rect x="28" y="28" width="904" height="164" rx="18" fill="#16365c"/>
+  <text x="56" y="92" fill="#f4efe4" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700">LLM Dersleri</text>
+  <text x="56" y="132" fill="#d7e6f5" font-family="Arial, Helvetica, sans-serif" font-size="20">Büyük dil modellerini sade Türkçe ile öğren</text>
+  <g transform="translate(700,58)">
+    <rect x="0" y="0" width="196" height="36" rx="8" fill="#e8b86d"/>
+    <text x="98" y="24" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">1 Temeller</text>
+    <rect x="0" y="46" width="196" height="36" rx="8" fill="#7eb6d9"/>
+    <text x="98" y="70" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">2 LLM Bilimcisi</text>
+    <rect x="0" y="92" width="196" height="36" rx="8" fill="#8fcaa0"/>
+    <text x="98" y="116" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">3 LLM Mühendisi</text>
+  </g>
+</svg>

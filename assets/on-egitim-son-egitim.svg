@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="t d">
+  <title id="t">Ön eğitim ve son eğitim</title>
+  <desc id="d">Ham metinden asistana giden üç adım</desc>
+  <rect width="900" height="200" fill="#f7f4ee"/>
+  <text x="24" y="32" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Model nasıl asistan olur?</text>
+  <rect x="24" y="60" width="250" height="110" rx="14" fill="#7eb6d9"/>
+  <text x="149" y="100" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">1. Ön eğitim</text>
+  <text x="149" y="126" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="12">Dev ham metin</text>
+  <text x="149" y="146" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="12">Sonraki kelimeyi tahmin et</text>
+  <polygon points="286,115 310,115 310,105 334,120 310,135 310,125 286,125" fill="#0f2744"/>
+  <rect x="346" y="60" width="250" height="110" rx="14" fill="#e8b86d"/>
+  <text x="471" y="100" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">2. Gözetimli ince ayar</text>
+  <text x="471" y="126" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="12">Soru ve iyi cevap</text>
+  <text x="471" y="146" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="12">Talimat izlemeyi öğrenir</text>
+  <polygon points="608,115 632,115 632,105 656,120 632,135 632,125 608,125" fill="#0f2744"/>
+  <rect x="668" y="60" width="208" height="110" rx="14" fill="#8fcaa0"/>
+  <text x="772" y="100" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">3. Tercih hizalama</text>
+  <text x="772" y="126" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="12">İyi cevap / kötü cevap</text>
+  <text x="772" y="146" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="12">Üslup ve yarar artar</text>
+</svg>

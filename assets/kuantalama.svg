@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-labelledby="t d">
+  <title id="t">Kuantalama fikri</title>
+  <desc id="d">Sayıları daha az bitle saklamak</desc>
+  <rect width="860" height="220" fill="#f7f4ee"/>
+  <text x="24" y="32" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Kuantalama: sayıları daha kaba ama daha küçük saklamak</text>
+  <rect x="24" y="60" width="250" height="120" rx="14" fill="#7eb6d9"/>
+  <text x="149" y="105" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">16 bit / 32 bit</text>
+  <text x="149" y="132" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Daha hassas, daha ağır</text>
+  <text x="149" y="154" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Eğitimde sık görülür</text>
+  <polygon points="294,120 324,120 324,110 350,125 324,140 324,130 294,130" fill="#0f2744"/>
+  <rect x="370" y="60" width="220" height="120" rx="14" fill="#e8b86d"/>
+  <text x="480" y="105" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">8 bit / 4 bit</text>
+  <text x="480" y="132" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Daha az bellek</text>
+  <text x="480" y="154" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Biraz kalite kaybı olabilir</text>
+  <polygon points="610,120 640,120 640,110 666,125 640,140 640,130 610,130" fill="#0f2744"/>
+  <rect x="686" y="60" width="150" height="120" rx="14" fill="#8fcaa0"/>
+  <text x="761" y="105" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Yerel çalışma</text>
+  <text x="761" y="132" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Dizüstü, telefon,</text>
+  <text x="761" y="154" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">daha ucuz sunucu</text>
+</svg>

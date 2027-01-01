@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 0 920 280" role="img" aria-labelledby="t d">
+  <title id="t">Genel öğrenme yolu</title>
+  <desc id="d">Üç duraklı sade yol haritası: temeller, bilimci, mühendis</desc>
+  <rect width="920" height="280" fill="#f7f4ee"/>
+  <text x="40" y="42" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Öğrenme yolu</text>
+  <text x="40" y="68" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="14">İstersen temellerden başla. Asıl hedef iki yoldan biridir: model üretmek veya uygulama kurmak.</text>
+  <rect x="40" y="100" width="240" height="130" rx="16" fill="#e8b86d"/>
+  <text x="160" y="145" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">1. Temeller</text>
+  <text x="160" y="175" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Matematik, Python,</text>
+  <text x="160" y="195" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">sinir ağları, NLP</text>
+  <text x="160" y="215" text-anchor="middle" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="12">İsteğe bağlı</text>
+  <polygon points="300,165 340,165 340,155 370,170 340,185 340,175 300,175" fill="#0f2744"/>
+  <rect x="390" y="100" width="240" height="130" rx="16" fill="#7eb6d9"/>
+  <text x="510" y="145" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">2. LLM Bilimcisi</text>
+  <text x="510" y="175" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Mimari, eğitim, hizalama,</text>
+  <text x="510" y="195" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">ölçme, küçültme</text>
+  <text x="510" y="215" text-anchor="middle" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="12">Modeli anlamak ve geliştirmek</text>
+  <polygon points="650,165 690,165 690,155 720,170 690,185 690,175 650,175" fill="#0f2744"/>
+  <rect x="740" y="100" width="140" height="130" rx="16" fill="#8fcaa0"/>
+  <text x="810" y="145" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">3. Mühendis</text>
+  <text x="810" y="175" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">RAG, ajan,</text>
+  <text x="810" y="195" text-anchor="middle" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">dağıtım, güvenlik</text>
+  <text x="810" y="215" text-anchor="middle" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="12">Uygulama kurmak</text>
+</svg>

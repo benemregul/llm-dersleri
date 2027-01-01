@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-labelledby="t d">
+  <title id="t">LLM Bilimcisi yol haritası</title>
+  <desc id="d">Sekiz duraklı sade bilimci yolu</desc>
+  <rect width="920" height="420" fill="#f7f4ee"/>
+  <text x="30" y="36" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">LLM Bilimcisi: modeli anlamak ve geliştirmek</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="30" y="60" width="200" height="70" rx="12" fill="#7eb6d9"/>
+    <text x="130" y="90" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">1. Mimari</text>
+    <text x="130" y="112" text-anchor="middle" fill="#0f2744" font-size="12">Metin nasıl işlenir?</text>
+    <rect x="250" y="60" width="200" height="70" rx="12" fill="#7eb6d9"/>
+    <text x="350" y="90" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">2. Ön eğitim</text>
+    <text x="350" y="112" text-anchor="middle" fill="#0f2744" font-size="12">Dev metinle öğrenme</text>
+    <rect x="470" y="60" width="200" height="70" rx="12" fill="#7eb6d9"/>
+    <text x="570" y="90" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">3. Veri setleri</text>
+    <text x="570" y="112" text-anchor="middle" fill="#0f2744" font-size="12">Soru-cevap örnekleri</text>
+    <rect x="690" y="60" width="200" height="70" rx="12" fill="#7eb6d9"/>
+    <text x="790" y="90" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">4. İnce ayar</text>
+    <text x="790" y="112" text-anchor="middle" fill="#0f2744" font-size="12">Asistan haline getirme</text>
+    <rect x="30" y="180" width="200" height="70" rx="12" fill="#9ec9e6"/>
+    <text x="130" y="210" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">5. Tercih hizalama</text>
+    <text x="130" y="232" text-anchor="middle" fill="#0f2744" font-size="12">Daha iyi cevap seçmek</text>
+    <rect x="250" y="180" width="200" height="70" rx="12" fill="#9ec9e6"/>
+    <text x="350" y="210" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">6. Değerlendirme</text>
+    <text x="350" y="232" text-anchor="middle" fill="#0f2744" font-size="12">Model gerçekten iyi mi?</text>
+    <rect x="470" y="180" width="200" height="70" rx="12" fill="#9ec9e6"/>
+    <text x="570" y="210" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">7. Kuantalama</text>
+    <text x="570" y="232" text-anchor="middle" fill="#0f2744" font-size="12">Daha küçük ve hızlı model</text>
+    <rect x="690" y="180" width="200" height="70" rx="12" fill="#9ec9e6"/>
+    <text x="790" y="210" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">8. Yeni eğilimler</text>
+    <text x="790" y="232" text-anchor="middle" fill="#0f2744" font-size="12">Birleştirme, görüntü, düşünme</text>
+  </g>
+  <text x="30" y="300" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="14">Sıra önerilir ama zorunlu değildir. 1-2 kavramı verir, 3-5 modeli iyileştirir, 6 ölçer, 7 çalıştırmayı kolaylaştırır.</text>
+  <rect x="30" y="325" width="860" height="70" rx="12" fill="#fff"/>
+  <text x="50" y="355" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Kısa özet: Önce modelin nasıl okuduğunu öğren. Sonra veriyi ve eğitimi anla. En sonda modeli ölç ve küçült.</text>
+  <text x="50" y="378" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Uygulama kurmak istiyorsan 1, 6 ve 7 yeter; 3. modüle geçebilirsin.</text>
+</svg>

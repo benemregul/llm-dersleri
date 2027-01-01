@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-labelledby="t d">
+  <title id="t">LLM Mühendisi yol haritası</title>
+  <desc id="d">Sekiz duraklı sade mühendis yolu</desc>
+  <rect width="920" height="420" fill="#f7f4ee"/>
+  <text x="30" y="36" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">LLM Mühendisi: uygulamayı kurmak ve yayınlamak</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="30" y="60" width="200" height="70" rx="12" fill="#8fcaa0"/>
+    <text x="130" y="90" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">1. Modeli çalıştır</text>
+    <text x="130" y="112" text-anchor="middle" fill="#0f2744" font-size="12">API veya yerel model</text>
+    <rect x="250" y="60" width="200" height="70" rx="12" fill="#8fcaa0"/>
+    <text x="350" y="90" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">2. Vektör deposu</text>
+    <text x="350" y="112" text-anchor="middle" fill="#0f2744" font-size="12">Belgeleri sayıya çevir</text>
+    <rect x="470" y="60" width="200" height="70" rx="12" fill="#8fcaa0"/>
+    <text x="570" y="90" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">3. RAG</text>
+    <text x="570" y="112" text-anchor="middle" fill="#0f2744" font-size="12">Cevaba kaynak ekle</text>
+    <rect x="690" y="60" width="200" height="70" rx="12" fill="#8fcaa0"/>
+    <text x="790" y="90" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">4. İleri RAG</text>
+    <text x="790" y="112" text-anchor="middle" fill="#0f2744" font-size="12">SQL, araç, sıralama</text>
+    <rect x="30" y="180" width="200" height="70" rx="12" fill="#b7ddc4"/>
+    <text x="130" y="210" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">5. Ajanlar</text>
+    <text x="130" y="232" text-anchor="middle" fill="#0f2744" font-size="12">Düşün, araç kullan, bak</text>
+    <rect x="250" y="180" width="200" height="70" rx="12" fill="#b7ddc4"/>
+    <text x="350" y="210" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">6. Çıkarım hızı</text>
+    <text x="350" y="232" text-anchor="middle" fill="#0f2744" font-size="12">Daha hızlı cevap</text>
+    <rect x="470" y="180" width="200" height="70" rx="12" fill="#b7ddc4"/>
+    <text x="570" y="210" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">7. Dağıtım</text>
+    <text x="570" y="232" text-anchor="middle" fill="#0f2744" font-size="12">Demo, sunucu, telefon</text>
+    <rect x="690" y="180" width="200" height="70" rx="12" fill="#b7ddc4"/>
+    <text x="790" y="210" text-anchor="middle" fill="#0f2744" font-size="14" font-weight="700">8. Güvenlik</text>
+    <text x="790" y="232" text-anchor="middle" fill="#0f2744" font-size="12">Saldırıyı tanı ve savun</text>
+  </g>
+  <text x="30" y="300" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="14">İlk ürün için 1, 2, 3 ve 7 yeter. Ajan, hız ve güvenlik sonra gelir.</text>
+  <rect x="30" y="325" width="860" height="70" rx="12" fill="#fff"/>
+  <text x="50" y="355" fill="#0f2744" font-family="Arial, Helvetica, sans-serif" font-size="13">Kısa özet: Modeli çalıştır, kendi belgelerini bağla, cevabı ölç, sonra yayınla ve koru.</text>
+  <text x="50" y="378" fill="#3d4f63" font-family="Arial, Helvetica, sans-serif" font-size="13">Modelin içini değiştirmek istiyorsan 2. modüle bak.</text>
+</svg>
